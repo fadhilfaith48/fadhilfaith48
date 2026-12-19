@@ -85,14 +85,13 @@
           <img src="https://vercel.app" alt="DineFlow POS" />
         </a>
       </td>
-      <td>
         <a href="https://madiun-sigap.vercel.app/">
           <img src="https://vercel.app" alt="Madiun Sigap" />
         </a>
       </td>
       <td>
         <a href="https://market-news-roan.vercel.app/">
-          <img src="https://market-news-roan.vercel.app" alt="Markert News" />
+          <img src="https://market-news-roan.vercel.app" alt="Market News" />
         </a>
       </td>
       <td>
